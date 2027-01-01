@@ -1,6 +1,6 @@
 # ⚠️ Legacy snapshot — superseded
 
-**This repository is an archived snapshot of an early A-share factor-falsification record (snapshot tree: one commit, 2026-09-05; this pointer README was added on 2027-01-01). It is kept as a pointer only. Do not cite numbers from this snapshot.**
+**This repository is an archived snapshot of an early A-share factor-falsification record (snapshot tree: one commit, 2026-09-05; this pointer README was added on 2027-01-01; dates in this file are UTC+8). It is kept as a pointer only. Do not cite numbers from this snapshot.**
 
 ➡️ **Current, corrected release: [ON9z/factor-falsification-release](https://github.com/ON9z/factor-falsification-release)**
 
@@ -28,7 +28,7 @@ Not investment advice. The snapshot content receives no support and no updates; 
 <a id="zh-cn"></a>
 ## 中文
 
-**这份快照是什么。** 2026-09-05 第一次公开的版本：一份中文 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`，以及 `data/` 下 8 个聚合 JSON。快照本体是单次提交（`218e12e`，2026-09-05）；此后的改动只有作者两次小补充（`4c9ce79`，2026-09-06，README 一节；`b8b7979`，2026-09-15，预注册 #PR-002 的替代说明）以及本指针 README（2027-01-01）。没有包校验、没有 manifest、没有英文/日文文档。
+**这份快照是什么。** 2026-09-05 第一次公开的版本（本文件日期口径为 UTC+8）：一份中文 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`，以及 `data/` 下 8 个聚合 JSON。快照本体是单次提交（`218e12e`，2026-09-05）；此后的改动只有作者两次小补充（`4c9ce79`，2026-09-06，README 一节；`b8b7979`，2026-09-15，预注册 #PR-002 的替代说明）以及本指针 README（2027-01-01）。没有包校验、没有 manifest、没有英文/日文文档。
 
 **为什么被取代。** 维护中的发布仓库把同一批材料重新发布为 `docs/`、`scripts/`、`data/`，并附三语 README、`verify.py` + `MANIFEST.json` 和 `docs/ERRATA.md` —— 后者更正了本快照里的旧写法（例如“复权 bug 虚高约 2 倍”在 ERRATA 中记为 h20 test t 之比 1.44 倍 / full-sample t 约 2.6 倍；可评单元是 39 个，不是 42 个）。
 
@@ -45,7 +45,7 @@ Not investment advice. The snapshot content receives no support and no updates; 
 <a id="ja"></a>
 ## 日本語
 
-**このスナップショットは何か。** 2026-09-05 に初めて公開された版です：中国語 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`、`data/` 以下の 8 つの集計 JSON。スナップショット本体は 1 コミット（`218e12e`、2026-09-05）のみです。その後の変更は著者による小さな追記 2 件（`4c9ce79`、2026-09-06、README の一節；`b8b7979`、2026-09-15、事前登録 #PR-002 の上書きメモ）と、このポインタ README（2027-01-01）だけです。パッケージ検証も MANIFEST も英語・日本語の文書もありません。
+**このスナップショットは何か。** 2026-09-05 に初めて公開された版です（本ファイルの日付は UTC+8）：中国語 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`、`data/` 以下の 8 つの集計 JSON。スナップショット本体は 1 コミット（`218e12e`、2026-09-05）のみです。その後の変更は著者による小さな追記 2 件（`4c9ce79`、2026-09-06、README の一節；`b8b7979`、2026-09-15、事前登録 #PR-002 の上書きメモ）と、このポインタ README（2027-01-01）だけです。パッケージ検証も MANIFEST も英語・日本語の文書もありません。
 
 **なぜ置き換えられたか。** 現在メンテナンスされているリリースリポジトリが、同じ資料を `docs/`・`scripts/`・`data/` として再公開し、3 言語 README、`verify.py` + `MANIFEST.json`、`docs/ERRATA.md` を添えています。ERRATA は本スナップショットの古い表現を訂正しています（例：「調整バグで約 2 倍の過大評価」は h20 test t の比 1.44 倍／full-sample t 約 2.6 倍、評価可能セルは 42 ではなく 39）。
 
