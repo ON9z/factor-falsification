@@ -11,13 +11,15 @@
 <a id="english"></a>
 ## English
 
-**What this snapshot is.** The 2026-09-05 first public dump: a Chinese README, `validation-standard.md`, `factor-graveyard.md`, `factor_backtester.py`, `factor_library.py`, and eight aggregate JSON files under `data/`. One commit (`218e12e`); no package check, no manifest, no English/Japanese docs.
+**What this snapshot is.** The 2026-09-05 first public dump: a Chinese README, `validation-standard.md`, `factor-graveyard.md`, `factor_backtester.py`, `factor_library.py`, and eight aggregate JSON files under `data/`. The snapshot tree is a single commit (`218e12e`, 2026-09-05); the only later changes are two small author follow-ups (`4c9ce79`, 2026-09-06, a README section; `b8b7979`, 2026-09-15, a preregistry supersede note) and this pointer README (2027-01-01). It has no package check, no manifest, and no English/Japanese source docs.
 
 **Why it is superseded.** The maintained release re-publishes the same material as `docs/`, `scripts/`, `data/` with trilingual READMEs, `verify.py` + `MANIFEST.json`, and `docs/ERRATA.md` — which corrects this snapshot's wording (e.g. the "~2×" adjustment-bug inflation is stated there as h20 test-t ratio 1.44× / full-sample t ≈ 2.6×; 39 evaluable cells, not 42).
 
 **The result in one line.** 14 A-share cross-sectional factors × 3 horizons = 42 prespecified cells; 39 evaluable (`analyst_rating` has no sample); 3 pass the ten-gate screen (`size` h=10 and h=20; `analyst_upside` h=20); after post-protocol checks, **0 survive**.
 
 **Go here instead →** https://github.com/ON9z/factor-falsification-release
+
+**License.** Code is released under the MIT License; documentation is released under CC BY 4.0 (see `LICENSE`). GitHub's sidebar shows Other because this is a dual license.
 
 Not investment advice. This archived snapshot receives no support and no updates.
 
@@ -26,13 +28,15 @@ Not investment advice. This archived snapshot receives no support and no updates
 <a id="zh-cn"></a>
 ## 中文
 
-**这份快照是什么。** 2026-09-05 第一次公开的版本：一份中文 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`，以及 `data/` 下 8 个聚合 JSON。只有一次提交（`218e12e`）；没有包校验、没有 manifest、没有英文/日文文档。
+**这份快照是什么。** 2026-09-05 第一次公开的版本：一份中文 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`，以及 `data/` 下 8 个聚合 JSON。快照本体是单次提交（`218e12e`，2026-09-05）；此后的改动只有作者两次小补充（`4c9ce79`，2026-09-06，README 一节；`b8b7979`，2026-09-15，预注册 #PR-002 的替代说明）以及本指针 README（2027-01-01）。没有包校验、没有 manifest、没有英文/日文文档。
 
 **为什么被取代。** 维护中的发布仓库把同一批材料重新发布为 `docs/`、`scripts/`、`data/`，并附三语 README、`verify.py` + `MANIFEST.json` 和 `docs/ERRATA.md` —— 后者更正了本快照里的旧写法（例如“复权 bug 虚高约 2 倍”在 ERRATA 中记为 h20 test t 之比 1.44 倍 / full-sample t 约 2.6 倍；可评单元是 39 个，不是 42 个）。
 
 **一句话结论。** 14 个 A 股横截面因子 × 3 个持有期 = 42 个预先指定单元；39 个可评估（`analyst_rating` 无样本）；3 个通过十道闸门初筛（`size` h=10、h=20；`analyst_upside` h=20）；经事后核查后**存活 0 个**。
 
 **请移步 →** https://github.com/ON9z/factor-falsification-release
+
+**许可。** 代码采用 MIT License；文档采用 CC BY 4.0（见 `LICENSE`）。GitHub 侧栏显示 Other 是因为这是双许可。
 
 不是投资建议。本归档快照不再维护、不提供支持。
 
@@ -41,12 +45,14 @@ Not investment advice. This archived snapshot receives no support and no updates
 <a id="ja"></a>
 ## 日本語
 
-**このスナップショットは何か。** 2026-09-05 に初めて公開された版です：中国語 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`、`data/` 以下の 8 つの集計 JSON。コミットは 1 つ（`218e12e`）のみで、パッケージ検証も MANIFEST も英語・日本語の文書もありません。
+**このスナップショットは何か。** 2026-09-05 に初めて公開された版です：中国語 README、`validation-standard.md`、`factor-graveyard.md`、`factor_backtester.py`、`factor_library.py`、`data/` 以下の 8 つの集計 JSON。スナップショット本体は 1 コミット（`218e12e`、2026-09-05）のみです。その後の変更は著者による小さな追記 2 件（`4c9ce79`、2026-09-06、README の一節；`b8b7979`、2026-09-15、事前登録 #PR-002 の上書きメモ）と、このポインタ README（2027-01-01）だけです。パッケージ検証も MANIFEST も英語・日本語の文書もありません。
 
 **なぜ置き換えられたか。** 現在メンテナンスされているリリースリポジトリが、同じ資料を `docs/`・`scripts/`・`data/` として再公開し、3 言語 README、`verify.py` + `MANIFEST.json`、`docs/ERRATA.md` を添えています。ERRATA は本スナップショットの古い表現を訂正しています（例：「調整バグで約 2 倍の過大評価」は h20 test t の比 1.44 倍／full-sample t 約 2.6 倍、評価可能セルは 42 ではなく 39）。
 
 **一行の結論。** A 株クロスセクションファクター 14 個 × 保有期間 3 つ = 事前指定 42 セル。評価可能 39（`analyst_rating` はサンプルなし）、10 ゲート初回通過 3（`size` h=10・h=20、`analyst_upside` h=20）、事後検査後は**生存 0**。
 
 **移行先 →** https://github.com/ON9z/factor-falsification-release
+
+**ライセンス。** コードは MIT License、文書は CC BY 4.0（`LICENSE` 参照）。GitHub のサイドバーで Other と表示されるのは二重ライセンスのためです。
 
 投資助言ではありません。このアーカイブ済みスナップショットは更新もサポートもありません。
