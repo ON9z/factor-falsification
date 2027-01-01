@@ -1,6 +1,6 @@
 # ⚠️ Legacy snapshot — superseded
 
-**This repository is an archived snapshot (single commit, 2026-09-05) of an early A-share factor-falsification record. It is kept as a pointer only. Do not cite numbers from this snapshot.**
+**This repository is an archived snapshot of an early A-share factor-falsification record (snapshot tree: one commit, 2026-09-05; this pointer README was added on 2027-01-01). It is kept as a pointer only. Do not cite numbers from this snapshot.**
 
 ➡️ **Current, corrected release: [ON9z/factor-falsification-release](https://github.com/ON9z/factor-falsification-release)**
 
@@ -21,7 +21,7 @@
 
 **License.** Code is released under the MIT License; documentation is released under CC BY 4.0 (see `LICENSE`). GitHub's sidebar shows Other because this is a dual license.
 
-Not investment advice. This archived snapshot receives no support and no updates.
+Not investment advice. The snapshot content receives no support and no updates; the pointer README records the 2027-01-01 clarification.
 
 ---
 
