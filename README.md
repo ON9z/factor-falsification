@@ -19,7 +19,7 @@
 
 **Go here instead →** https://github.com/ON9z/factor-falsification-release
 
-**License.** Code is released under the MIT License; documentation is released under CC BY 4.0 (see `LICENSE`). GitHub's sidebar shows Other because this is a dual license.
+**License.** Code is released under the MIT License (`LICENSE`); documentation is released under CC BY 4.0 (`LICENSE-CC-BY-4.0`); scope and disclaimers are in `LICENSING.md`. GitHub detects the root `LICENSE` as MIT.
 
 Not investment advice. The snapshot content receives no support and no updates; the pointer README records the 2027-01-01 clarification.
 
@@ -36,7 +36,7 @@ Not investment advice. The snapshot content receives no support and no updates; 
 
 **请移步 →** https://github.com/ON9z/factor-falsification-release
 
-**许可。** 代码采用 MIT License；文档采用 CC BY 4.0（见 `LICENSE`）。GitHub 侧栏显示 Other 是因为这是双许可。
+**许可。** 代码采用 MIT License（`LICENSE`）；文档采用 CC BY 4.0（`LICENSE-CC-BY-4.0`）；范围与免责声明见 `LICENSING.md`。GitHub 会把根目录 `LICENSE` 识别为 MIT。
 
 不是投资建议。本归档快照不再维护、不提供支持。
 
@@ -53,6 +53,6 @@ Not investment advice. The snapshot content receives no support and no updates; 
 
 **移行先 →** https://github.com/ON9z/factor-falsification-release
 
-**ライセンス。** コードは MIT License、文書は CC BY 4.0（`LICENSE` 参照）。GitHub のサイドバーで Other と表示されるのは二重ライセンスのためです。
+**ライセンス。** コードは MIT License（`LICENSE`）、文書は CC BY 4.0（`LICENSE-CC-BY-4.0`）、適用範囲と免責は `LICENSING.md` を参照。GitHub はルートの `LICENSE` を MIT として認識します。
 
 投資助言ではありません。このアーカイブ済みスナップショットは更新もサポートもありません。

@@ -1,6 +1,5 @@
-License
+MIT License
 
-1. Code
 Copyright (c) 2026 Jiadong Lin (林嘉栋)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -20,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-2. Manuscripts and documentation
-Documentation in this repository is licensed under Creative Commons
-Attribution 4.0 International (CC BY 4.0), unless a file states otherwise.
-
-3. Excluded material
-This license does NOT apply to:
-- futures or A-share market data (not included in this package);
-- third-party model weights or datasets (not redistributed here);
-- third-party software or documentation referenced by the released code.
-
-4. No warranty / no investment advice
-This repository is a research record, not investment advice, and comes with
-no warranty of fitness for trading, investment, or production use.
